@@ -1,0 +1,14 @@
+أبيات المجلس: قصائد «من عيون الشعر» في مكتبة راوية، من ويكي مصدر العربية (https://ar.wikisource.org)، مرخّصة
+بموجب المشاع الإبداعي نسب المصنَّف - الترخيص بالمثل 4.0 (CC BY-SA 4.0)، والملفان bank.json وdaily.json تحت الرخصة نفسها.
+لكل قصيدة في bank.json اسم صفحتها ورقم مراجعتها. التغييرات: حُذفت صيغة الويكي، وقُسمت الأبيات إلى صدر وعجز، ونُشرت القصيدة
+التي في صفحات عدّة مرة واحدة، واختيرت منها قصائد «من عيون الشعر»؛ وdaily.json جدول «تحدي اليوم»، يسمّي أبياتها بمعرّفاتها.
+
+The verses of المجلس (Rawiya's games): the poems of «من عيون الشعر» in the Rawiya catalog, from Arabic Wikisource
+(https://ar.wikisource.org), licensed CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); bank.json and
+daily.json are under the same licence. Each poem in bank.json records its source page and revision. Changes: wiki
+markup removed, verses split into hemistichs, a poem found on several pages published once, and the poems of «من عيون
+الشعر» chosen; daily.json is the schedule of تحدي اليوم, naming their verses by id.
+
+قصص القصائد («q» في bank.json) كُتبت لراوية من كتب الأدب والتاريخ التي تسمّيها كل قصة، وليست من ويكي مصدر.
+The stories of the poems ("q" in bank.json) are written for Rawiya from the classical sources each one names; they are
+not from Wikisource.

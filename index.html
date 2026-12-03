@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>راوية Rawiya — رفيقك في الشعر العربي</title>
-<meta name="description" content="راوية: اقرأ الشعر العربي الفصيح واحفظه بيتاً بيتاً، مع مراجعة متباعدة وقصص كثير من أشهر القصائد وكشف البحر والقافية. لأندرويد والآيفون والمتصفح، بلا حساب ولا إعلانات.">
+<meta name="description" content="راوية: اقرأ الشعر العربي الفصيح واحفظه بيتاً بيتاً، مع مراجعة متباعدة وقصص كثير من أشهر القصائد وكشف البحر والقافية، والمساجلة وتحدي اليوم. لأندرويد والآيفون والمتصفح، بلا حساب ولا إعلانات.">
 <meta name="theme-color" content="#0F1216" media="(prefers-color-scheme: dark)">
 <meta name="theme-color" content="#F3ECDD" media="(prefers-color-scheme: light)">
 <meta property="og:title" content="راوية — رفيقك في الشعر العربي">
@@ -102,6 +102,9 @@
   .source .nobr { white-space: nowrap; }
   .source button { font: inherit; font-size: 14px; border: 1px solid var(--hairline); background: var(--surface);
                    color: var(--ink); border-radius: 10px; padding: 6px 12px; cursor: pointer; }
+  /* Below 300px the copy button goes under the address, which has the card's width and keeps its three lines: beside
+     the button it broke inside «github.io» below 290px (0.7.1's live check). */
+  @media (max-width: 299px) { .source { flex-wrap: wrap; } .source code { flex-basis: 100%; } }
   .meta { font-size: 13px; color: var(--ink3); margin-top: 10px; }
 
   footer.wrap { margin-top: 64px; padding-block: 28px 40px; border-top: 1px solid var(--hairline); text-align: center;
@@ -151,16 +154,17 @@
     <div class="card"><h3>مكتبتك لك</h3><p>بلا حساب ولا إعلانات ولا تتبّع. تبقى قصائدك على جهازك، وتنقلها بنسخة احتياطية.</p></div>
     <div class="card"><h3>استمع بيتاً بيتاً</h3><p>اربط القصيدة بإلقائها على يوتيوب، واضبط بداية كل بيت بلمسة، ثم كرّر الإلقاء بيتاً بيتاً أو موصولاً، مع وقفة تردّده فيها.</p></div>
     <div class="card"><h3>سمّع بصوتك</h3><p>قل البيت وليس أمامك إلا ما قبله، فيكتب الجهاز ما سمعه ويلوّن كل كلمة: صحيحة أو قريبة أو خاطئة أو ناقصة.</p></div>
+    <div class="card"><h3>المجلس</h3><p>ساجِل بالشعر: تقول بيتاً يبدأ بالحرف الذي ختم به صاحبك بيته. وتساجل ستة رواة يحفظ كلٌّ منهم أكثر ممن قبله، أو «المؤدّبة» التي تلين لك إذا تعثّرت، أو صاحبك على هاتف واحد والتطبيق حَكَم بينكما فيما يعرف من الأبيات. وفيه كل يوم «تحدي اليوم»: خمسة أبيات تكملها أو تجد قافيتها. وفيه منازل وألقاب تنالها بما تحفظ وتراجع وتلعب. ولك أن تخفيه كله.</p></div>
   </div>
 
   <div class="divider" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 30 30" fill="none" stroke="currentColor" stroke-width="1.6"><polygon points="15,1 29,15 15,29 1,15"/><rect x="5.1" y="5.1" width="19.8" height="19.8"/></svg></div>
   <h2 id="download">نزّل راوية</h2>
-  <p class="section-lead">مجاناً، على أي جهاز. الإصدار ٠.٧.١، ٢٦ نوفمبر ٢٠٢٦.</p>
+  <p class="section-lead">مجاناً، على أي جهاز. الإصدار ٠.٨.٠، ٣ ديسمبر ٢٠٢٦.</p>
   <div class="downloads">
     <div class="card download">
       <h3>أندرويد</h3>
       <div class="actions">
-        <a class="button primary" href="https://github.com/moumen-akkad/moumen-akkad.github.io/releases/latest/download/Rawiya.apk">تنزيل التطبيق (٦٢ م.ب)</a>
+        <a class="button primary" href="https://github.com/moumen-akkad/moumen-akkad.github.io/releases/latest/download/Rawiya.apk">تنزيل التطبيق (٦٦ م.ب)</a>
       </div>
       <p class="note">افتح الملف بعد تنزيله، واسمح للمتصفح بتثبيت التطبيقات إن سألك أندرويد. الإصدارات الجديدة تُثبَّت فوق القديمة وتبقى قصائدك.</p>
     </div>
@@ -172,7 +176,7 @@
       </div>
       <p class="note">عبر <a href="https://altstore.io">AltStore</a> أو <a href="https://sidestore.io">SideStore</a>، وتأتيك التحديثات منهما. بحساب Apple مجاني يجدّد AltStore التطبيق كل أسبوع.</p>
       <div class="source"><code id="source-url">https://<wbr>moumen<wbr><span class="nobr">-a</span>kkad.github.io<wbr>/altstore.json</code><button type="button" id="copy-source">نسخ</button></div>
-      <p class="meta">أو <a href="https://github.com/moumen-akkad/moumen-akkad.github.io/releases/download/v0.7.1/Rawiya.ipa">نزّل ملف IPA</a> (١٠ م.ب) وثبّته بنفسك.</p>
+      <p class="meta">أو <a href="https://github.com/moumen-akkad/moumen-akkad.github.io/releases/download/v0.8.0/Rawiya.ipa">نزّل ملف IPA</a> (١١ م.ب) وثبّته بنفسك.</p>
     </div>
     <div class="card download">
       <h3>في المتصفح</h3>
